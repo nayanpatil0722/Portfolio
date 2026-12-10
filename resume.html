@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Resume — Nayan Ganesh Patil | BCA Student &amp; IT Internship Seeker</title>
+  <meta name="description" content="ATS-friendly resume of Nayan Ganesh Patil, Third-Year BCA student at GH Raisoni College of Engineering and Management, Jalgaon, seeking IT and software development internships.">
+  <style>
+    :root {
+      --ink: #111111;
+      --muted: #333333;
+      --rule: #444444;
+      --accent: #0b5fff;
+      --border: #d8dee9;
+      --bg: #eef1f6;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      color: var(--ink);
+      background:
+        radial-gradient(circle at 12% 8%, rgba(108, 43, 217, 0.08), transparent 36%),
+        radial-gradient(circle at 88% 12%, rgba(11, 95, 255, 0.08), transparent 38%),
+        var(--bg);
+      -webkit-font-smoothing: antialiased;
+    }
+    .toolbar {
+      max-width: 820px;
+      margin: 20px auto 0;
+      padding: 10px 14px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+      background: rgba(255, 255, 255, 0.76);
+      backdrop-filter: blur(18px) saturate(160%);
+      -webkit-backdrop-filter: blur(18px) saturate(160%);
+      border: 1px solid rgba(255, 255, 255, 0.85);
+      border-radius: 18px;
+      box-shadow:
+        inset 0 1px 0 rgba(255, 255, 255, 0.9),
+        0 8px 24px rgba(15, 23, 42, 0.06);
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 9px 16px;
+      border-radius: 999px;
+      font-family: inherit;
+      font-size: 13.5px;
+      font-weight: 600;
+      text-decoration: none;
+      cursor: pointer;
+      border: 1px solid rgba(20, 21, 24, 0.12);
+      background: rgba(255, 255, 255, 0.85);
+      color: var(--ink);
+      transition: transform 0.15s ease, background-color 0.15s ease;
+    }
+    .btn:hover {
+      transform: translateY(-1px);
+      background: #ffffff;
+    }
+    .btn-primary {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #ffffff;
+    }
+    .btn-primary:hover {
+      background: #004be0;
+    }
+    .sheet {
+      max-width: 820px;
+      margin: 16px auto 40px;
+      background: #ffffff;
+      padding: 42px 52px;
+      border: 1px solid #e2e8f0;
+      border-radius: 12px;
+      box-shadow: 0 12px 32px rgba(15, 23, 42, 0.07);
+      font-family: "Times New Roman", Times, Georgia, serif;
+      font-size: 14px;
+      line-height: 1.42;
+      color: var(--ink);
+    }
+    .resume-header {
+      text-align: center;
+      margin-bottom: 12px;
+    }
+    .resume-header h1 {
+      margin: 0 0 3px;
+      font-size: 27px;
+      font-weight: 400;
+      letter-spacing: 0.01em;
+    }
+    .role {
+      font-size: 15px;
+      margin: 0 0 5px;
+      color: var(--ink);
+    }
+    .contact-line {
+      font-size: 12.5px;
+      color: var(--muted);
+      line-height: 1.45;
+    }
+    .contact-line a {
+      color: var(--ink);
+      text-decoration: none;
+    }
+    .contact-line a:hover {
+      text-decoration: underline;
+    }
+    .sep {
+      margin: 0 6px;
+      color: #666666;
+    }
+    section {
+      margin-bottom: 11px;
+    }
+    section:last-child {
+      margin-bottom: 0;
+    }
+    h2 {
+      font-size: 15.5px;
+      font-weight: 400;
+      color: var(--ink);
+      border-bottom: 1px solid var(--rule);
+      padding-bottom: 2px;
+      margin: 0 0 6px;
+    }
+    p {
+      margin: 0 0 5px;
+      text-align: left;
+    }
+    p:last-child {
+      margin-bottom: 0;
+    }
+    .skills-list {
+      padding-left: 14px;
+      display: grid;
+      gap: 3px;
+    }
+    .skills-list p {
+      margin: 0;
+    }
+    .entry-block {
+      padding-left: 14px;
+    }
+    .entry-title {
+      font-size: 14px;
+      font-weight: 700;
+      margin: 0 0 3px;
+    }
+    .bullet-list {
+      list-style: none;
+      margin: 2px 0 0;
+      padding-left: 12px;
+    }
+    .bullet-list li {
+      position: relative;
+      padding-left: 14px;
+      margin-bottom: 2.5px;
+    }
+    .bullet-list li::before {
+      content: "–";
+      position: absolute;
+      left: 0;
+      top: 0;
+    }
+    .bullet-list li a {
+      color: var(--ink);
+      text-decoration: none;
+    }
+    .bullet-list li a:hover {
+      text-decoration: underline;
+    }
+    .edu-list {
+      padding-left: 14px;
+      display: grid;
+      gap: 4px;
+    }
+    .row-between {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 12px;
+    }
+    .edu-right-bold {
+      font-weight: 700;
+      white-space: nowrap;
+    }
+    .edu-right-italic {
+      font-style: italic;
+      white-space: nowrap;
+    }
+    .summary-text,
+    .interests-text {
+      padding-left: 14px;
+    }
+    @media print {
+      @page {
+        size: A4;
+        margin: 12mm 14mm;
+      }
+      body {
+        background: #ffffff;
+      }
+      .toolbar {
+        display: none;
+      }
+      .sheet {
+        margin: 0;
+        padding: 0;
+        border: none;
+        border-radius: 0;
+        box-shadow: none;
+        max-width: none;
+        font-size: 13.2px;
+        line-height: 1.38;
+      }
+      .resume-header h1 {
+        font-size: 26px;
+      }
+      h2 {
+        font-size: 15px;
+      }
+    }
+    @media (max-width: 640px) {
+      .toolbar {
+        margin: 14px 12px 0;
+      }
+      .sheet {
+        margin: 12px;
+        padding: 24px 18px;
+      }
+      .row-between {
+        flex-wrap: wrap;
+        gap: 2px 10px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="toolbar">
+    <a class="btn" href="index.html">&larr; Back to Portfolio</a>
+    <div style="display:flex;gap:10px;flex-wrap:wrap;">
+      <a class="btn" href="assets/Nayan_Ganesh_Patil_Resume.pdf" download="Nayan_Ganesh_Patil_Resume.pdf">Download PDF</a>
+      <button class="btn btn-primary" type="button" onclick="window.print()">Print / Save PDF</button>
+    </div>
+  </div>
+
+  <main class="sheet">
+    <header class="resume-header">
+      <h1>Nayan Ganesh Patil</h1>
+      <p class="role">BCA Student | Fresher | IT Internship Seeker</p>
+      <div class="contact-line">
+        <div>
+          <a href="tel:+919637381221">+91 9637381221</a>
+          <span class="sep">|</span>
+          <a href="mailto:nayanpatil.graphics@gmail.com">nayanpatil.graphics@gmail.com</a>
+        </div>
+        <div>
+          <span>Erandol, Jalgaon, Maharashtra</span>
+          <span class="sep">|</span>
+          <a href="https://www.linkedin.com/in/nayan-patil-4a489b452" target="_blank" rel="noopener noreferrer">linkedin.com/in/nayan-patil-4a489b452</a>
+          <span class="sep">|</span>
+          <a href="https://github.com/nayanpatil0722" target="_blank" rel="noopener noreferrer">github.com/nayanpatil0722</a>
+        </div>
+      </div>
+    </header>
+
+    <section aria-labelledby="res-summary">
+      <h2 id="res-summary">Summary</h2>
+      <p class="summary-text">
+        Third-year Bachelor of Computer Applications (BCA) student seeking an IT internship to apply programming fundamentals, strengthen technical skills, and gain practical industry experience. Completed a Water Service Provider web application using Python and SQLite, with customer-facing service requests, request tracking, bill checking, payment options, and feedback, alongside an administrative dashboard. Interested in software and web application development. Graphic design is a personal passion that adds creativity and visual communication skills.
+      </p>
+    </section>
+
+    <section aria-labelledby="res-skills">
+      <h2 id="res-skills">Skills</h2>
+      <div class="skills-list">
+        <p><strong>Programming:</strong> C++ (Beginner), Python (Basic)</p>
+        <p><strong>Database:</strong> SQLite</p>
+        <p><strong>Development Tools:</strong> Visual Studio Code, Git, GitHub</p>
+        <p><strong>Graphic Design Tools:</strong> Adobe Photoshop, Adobe Illustrator, Canva</p>
+      </div>
+    </section>
+
+    <section aria-labelledby="res-experience">
+      <h2 id="res-experience">Experience</h2>
+      <div class="entry-block">
+        <h3 class="entry-title">Freelance Graphic Designer</h3>
+        <ul class="bullet-list">
+          <li>Create visual designs using Adobe Photoshop, Adobe Illustrator, and Canva.</li>
+          <li>Use layout, typography, colour selection, and visual communication principles in design work.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section aria-labelledby="res-projects">
+      <h2 id="res-projects">Projects</h2>
+      <div class="entry-block">
+        <h3 class="entry-title">Water Service Provider (WSP) | Python, SQLite</h3>
+        <ul class="bullet-list">
+          <li>Developed a full-stack web application for drinking-water supply services and customer management.</li>
+          <li>Added public-facing pages for services, product catalogue, contact/quote requests, and request-status tracking.</li>
+          <li>Implemented bill checking and payment options, including QR/online payment, and customer feedback.</li>
+          <li>Created an admin dashboard for managing customers, employees, categories, products, vehicles, bills, booking requests, and customer reviews.</li>
+          <li>Included project guide, presentation, and a Windows batch file to run the application.</li>
+          <li>GitHub: <a href="https://github.com/nayanpatil0722/Water-Service-Provider" target="_blank" rel="noopener noreferrer">github.com/nayanpatil0722/Water-Service-Provider</a>.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section aria-labelledby="res-education">
+      <h2 id="res-education">Education</h2>
+      <div class="edu-list">
+        <div>
+          <div class="row-between">
+            <strong>Bachelor of Computer Applications (BCA)</strong>
+            <span class="edu-right-bold">Expected: 2027</span>
+          </div>
+          <div class="row-between">
+            <span>GH Raisoni College of Engineering and Management, Jalgaon</span>
+            <span class="edu-right-italic">CGPA: 6.83 / 10</span>
+          </div>
+        </div>
+        <div><strong>Higher Secondary Certificate (12th)</strong> &ndash; 73.33%</div>
+        <div><strong>Secondary School Certificate (10th)</strong> &ndash; 79.00%</div>
+      </div>
+    </section>
+
+    <section aria-labelledby="res-interests">
+      <h2 id="res-interests">Interests</h2>
+      <p class="interests-text">
+        Software development, web applications, programming, and graphic design.
+      </p>
+    </section>
+  </main>
+</body>
+</html>
